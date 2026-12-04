@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,100,1;1,9..144,100..900,100,1&family=Karla:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,100,1;1,9..144,100..900,100,1&family=Karla:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&display=swap');
+
+.mobile-warning {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .mobile-warning {
+        position: fixed;
+        inset: 0;
+
+        z-index: 9999;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 30px;
+
+        background: #F5D9E8;
+    }
+
+    .mobile-warning-content {
+        max-width: 420px;
+
+        text-align: center;
+
+        color: #6F3651;
+    }
+
+    .mobile-warning h1 {
+        font-family: "DM Serif Display", serif;
+        font-size: 42px;
+        font-weight: 400;
+
+        margin-bottom: 25px;
+    }
+
+    .mobile-warning p {
+        font-family: "Quicksand", sans-serif;
+        font-size: 18px;
+        line-height: 1.7;
+
+        margin-bottom: 15px;
+    }
+
+    .mobile-warning button {
+        margin-top: 20px;
+
+        padding: 14px 25px;
+
+        border: none;
+        border-radius: 30px;
+
+        background: #6F3651;
+        color: #F5D9E8;
+
+        font-family: "Quicksand", sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+
+        cursor: pointer;
+    }
+
+    .mobile-warning button:hover {
+        opacity: 0.9;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* INTRO */
+    .intro-content {
+        padding: 0 25px;
+    }
+
+    .intro-content h1 {
+        font-size: 45px;
+    }
+
+    .intro-content p {
+        font-size: 16px;
+    }
+
+
+    /* CONTEÚDO */
+    .content {
+        padding: 80px 25px;
+    }
+
+    .content h1 {
+        font-size: 55px;
+        margin-bottom: 50px;
+    }
+
+    .birthday-message {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .video,
+    .message {
+        width: 100%;
+    }
+
+    .message h2 {
+        font-size: 34px;
+    }
+
+    .message p {
+        font-size: 18px;
+    }
+
+
+    /* FINAL */
+    .end-content {
+        padding: 80px 25px;
+    }
+
+    .end-message h1 {
+        font-size: 30px;
+        line-height: 1.5;
+    }
+
+    .end-message p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+
+    /* FOOTER */
+    footer {
+        min-height: 45vh;
+        padding: 60px 25px;
+    }
+
+    footer h1 {
+        font-size: 30px;
+        line-height: 1.5;
+    }
+
+    footer p {
+        font-size: 16px;
+    }
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #F5D9E8;
+    color: #FFF;
+    font-family: Quicksand;
+}
+
+.intro {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.gif-background {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-image: url("last.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 1 !important;
+
+    z-index: 1;
+}
+
+.intro-content {
+    background-color: #F5D9E890;
+    padding: 1rem;
+    border-radius: 1rem;
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+}
+
+.intro-content h1 {
+    font-family: "Quicksand";
+    color: #6F3651;
+}
+
+.intro-content p {
+    font-family: "Comfortaa";
+    color: #6F3651;
+}
+
+.content {
+    position: relative;
+    z-index: 5;
+
+    min-height: 100vh;
+    padding: 100px 10%;
+
+    background: #F5D9E8;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content h1 {
+    color: #6F3651;
+    font-size: 100px;
+    margin-bottom: 6rem;
+}
+
+.birthday-message {
+    width: 100%;
+    max-width: 1200px;
+
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.video-card {
+    display: block;
+    max-width: 400px;
+    padding: 20px;
+    margin: auto;
+    text-align: center;
+    text-decoration: none;
+    color: #6F3651;
+    background: #F7DCEB;
+    border: 1px solid #E8BFD0;
+    border-radius: 20px;
+    transition: transform .3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+}
+
+.video-thumbnail {
+    aspect-ratio: 16 / 9;
+    background: #E9C5D5;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 42px;
+}
+
+.video-card h3 {
+    margin: 18px 0 8px;
+}
+
+.video-card p {
+    color: #80566B;
+}
+
+.video-button {
+    background: #6F3651;
+    color: white;
+    padding: 12px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.message {
+    width: 50%;
+    color: #6F3651;
+    font-family: "Quicksand";
+}
+
+.message h2 {
+    font-family: "Comfortaa";
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.message p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.end-content {
+    min-height: 100vh;
+    padding: 120px 10%;
+
+    background: #F5D9E8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.end-message {
+    max-width: 900px;
+    color: #6F3651;
+}
+
+.end-message h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    margin-bottom: 60px;
+}
+
+.end-message p {
+    font-family: "Quicksand", sans-serif;
+    font-size: 21px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.end-message p:last-child {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    margin-top: 50px;
+}
+
+footer {
+    background-color: #6F3651;
+
+    min-height: 40vh;
+    padding: 80px 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+footer h1 {
+    max-width: 900px;
+
+    color: #F5D9E8;
+    font-family: "DM Serif Display", serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.5;
+}
